@@ -1,0 +1,3 @@
+Baseline_Model,PSO_Model,Baseline_RMSE,PSO_RMSE,RMSE_Improvement_Percentage
+Baseline Category Trend,PSO Category Trend,32.634338,32.529348,0.321717
+Baseline Ridge Regression,PSO Ridge Regression,27.047821,6.285845,76.760254

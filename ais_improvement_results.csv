@@ -1,0 +1,3 @@
+Baseline_Model,AIS_Model,Baseline_RMSE,AIS_RMSE,RMSE_Improvement_Percentage
+Baseline Category Trend,AIS Category Trend,32.634338,32.768922,-0.412401
+Baseline Ridge Regression,AIS Ridge Regression,27.047821,6.286594,76.757483

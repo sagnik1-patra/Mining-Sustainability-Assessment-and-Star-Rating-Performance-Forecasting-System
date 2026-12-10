@@ -1,0 +1,16 @@
+Reporting_Year,Year,Star_Rating,Predicted_Mines,Linear Regression,Ridge Regression,Random Forest,Category Linear Trend,Artificial Neural Network,Forecast_Model,Forecast_Type
+2024-25,2024,3,803,796.0,766.0149,756.67,802.6667,803.0064,Category Linear Trend,Illustrative Trend Projection
+2024-25,2024,4,332,323.0,325.6356,296.32,331.6667,342.1253,Category Linear Trend,Illustrative Trend Projection
+2024-25,2024,5,99,114.0,131.0494,95.24,98.6667,85.3354,Category Linear Trend,Illustrative Trend Projection
+2025-26,2025,3,823,813.1667,781.4649,756.67,823.1667,816.6159,Category Linear Trend,Illustrative Trend Projection
+2025-26,2025,4,353,340.1667,341.0856,296.32,353.1667,372.7434,Category Linear Trend,Illustrative Trend Projection
+2025-26,2025,5,108,131.1667,146.4994,95.24,108.1667,116.5367,Category Linear Trend,Illustrative Trend Projection
+2026-27,2026,3,844,830.3333,796.9149,756.67,843.6667,830.2255,Category Linear Trend,Illustrative Trend Projection
+2026-27,2026,4,375,357.3333,356.5356,296.32,374.6667,403.3615,Category Linear Trend,Illustrative Trend Projection
+2026-27,2026,5,118,148.3333,161.9494,95.24,117.6667,144.8834,Category Linear Trend,Illustrative Trend Projection
+2027-28,2027,3,864,847.5,812.3649,756.67,864.1667,843.835,Category Linear Trend,Illustrative Trend Projection
+2027-28,2027,4,396,374.5,371.9856,296.32,396.1667,433.9796,Category Linear Trend,Illustrative Trend Projection
+2027-28,2027,5,127,165.5,177.3994,95.24,127.1667,173.2302,Category Linear Trend,Illustrative Trend Projection
+2028-29,2028,3,885,864.6667,827.8149,756.67,884.6667,857.4445,Category Linear Trend,Illustrative Trend Projection
+2028-29,2028,4,418,391.6667,387.4356,296.32,417.6667,464.5977,Category Linear Trend,Illustrative Trend Projection
+2028-29,2028,5,137,182.6667,192.8494,95.24,136.6667,201.5769,Category Linear Trend,Illustrative Trend Projection

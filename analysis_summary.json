@@ -1,0 +1,29 @@
+{
+    "project_name": "Mining Sustainability Assessment and Star Rating Performance Forecasting System",
+    "dataset": "RS_Session_270_AU_4097_B.csv",
+    "historical_observations": 9,
+    "models_evaluated": 5,
+    "best_holdout_model": "Linear Regression",
+    "default_forecast_model": "Category Linear Trend",
+    "best_model_metrics": {
+        "MAE": 5.666666666666667,
+        "MSE": 43.00000000000023,
+        "RMSE": 6.557438524302018,
+        "R2_Score": 0.9994653647538606,
+        "MAPE": 1.9851842177818058
+    },
+    "latest_historical_year": "2023-24",
+    "latest_historical_total_mines": 1182,
+    "latest_historical_sustainability_index": 68.49407783417935,
+    "final_forecast_year": "2028-29",
+    "final_predicted_total_mines": 1440,
+    "final_predicted_sustainability_index": 69.61111111111111,
+    "projected_growth_percentage": 21.82741116751269,
+    "limitations": [
+        "Only three historical reporting years.",
+        "Only three holdout test observations.",
+        "R2 is a regression metric, not classification accuracy.",
+        "Forecasts are illustrative trend projections.",
+        "The sustainability index is a proposed rating-based proxy."
+    ]
+}

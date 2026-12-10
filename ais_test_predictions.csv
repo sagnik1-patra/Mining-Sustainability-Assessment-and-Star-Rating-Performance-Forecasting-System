@@ -1,0 +1,4 @@
+Reporting_Year,Year,Star_Rating,Actual_Mines,Baseline Linear Regression,Baseline Ridge Regression,Baseline Random Forest,Baseline Category Trend,AIS Category Trend,AIS Ridge Regression,AIS Neural Network
+2023-24,2023,3,775.0,780.0,737.728571,692.87,818.0,818.091616,778.750791,516.3243
+2023-24,2023,4,312.0,302.0,307.528571,278.49,301.0,300.924389,302.157621,277.6723
+2023-24,2023,5,95.0,97.0,123.028571,118.07,60.0,59.760104,97.760969,441.18323

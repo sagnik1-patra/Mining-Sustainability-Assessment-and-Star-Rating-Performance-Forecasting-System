@@ -1,0 +1,53 @@
+{
+    "project_name": "AIS-Based Mining Sustainability Assessment and Star Rating Performance Forecasting System",
+    "algorithm": "Artificial Immune System",
+    "optimization": "Clonal Selection Algorithm",
+    "models_evaluated": 7,
+    "best_overall_model": "AIS Ridge Regression",
+    "best_ais_model": "AIS Ridge Regression",
+    "best_ais_metrics": {
+        "MAE": 5.451379580043522,
+        "MSE": 39.52126779284918,
+        "RMSE": 6.286594292051077,
+        "R2_Score": 0.9995086171457169,
+        "MAPE": 2.181621536399199
+    },
+    "forecast_model": "AIS Category Trend",
+    "optimized_ridge_alpha": 0.026566622302669346,
+    "historical_observations": 9,
+    "training_observations": 6,
+    "testing_observations": 3,
+    "forecast_years": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+    ],
+    "latest_historical_total_mines": 1182,
+    "final_predicted_total_mines": 1417,
+    "final_predicted_sustainability_index": 69.45659844742413,
+    "improvement_analysis": [
+        {
+            "Baseline_Model": "Baseline Category Trend",
+            "AIS_Model": "AIS Category Trend",
+            "Baseline_RMSE": 32.6343377442,
+            "AIS_RMSE": 32.7689221077,
+            "RMSE_Improvement_Percentage": -0.4124010868
+        },
+        {
+            "Baseline_Model": "Baseline Ridge Regression",
+            "AIS_Model": "AIS Ridge Regression",
+            "Baseline_RMSE": 27.0478210925,
+            "AIS_RMSE": 6.2865942921,
+            "RMSE_Improvement_Percentage": 76.7574834566
+        }
+    ],
+    "limitations": [
+        "AIS improvement is not guaranteed.",
+        "Only three holdout observations are available.",
+        "Training-only optimization may overfit.",
+        "R2 is not classification accuracy.",
+        "Forecasts are illustrative projections."
+    ]
+}

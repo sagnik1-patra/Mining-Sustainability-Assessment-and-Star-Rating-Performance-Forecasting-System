@@ -1,0 +1,6 @@
+Rank,Model,MAE,MSE,RMSE,R2_Score,R2_Percentage,MAPE,Test_Samples,Evaluation_Type
+1,Linear Regression,5.666667,43.0,6.557439,0.999465,99.946536,1.985184,3,Chronological Holdout
+2,Ridge Regression,23.257143,731.584626,27.047821,0.990904,99.090393,11.915375,3,Chronological Holdout
+3,Category Linear Trend,29.666667,1065.0,32.634338,0.986758,98.675845,15.305378,3,Chronological Holdout
+4,Random Forest,46.236667,2800.160633,52.916544,0.965185,96.518454,15.207338,3,Chronological Holdout
+5,Artificial Neural Network,77.782567,7021.066643,83.791805,0.912704,91.270443,48.558652,3,Chronological Holdout

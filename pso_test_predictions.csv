@@ -1,0 +1,4 @@
+Reporting_Year,Year,Star_Rating,Actual_Mines,Baseline Linear Regression,Baseline Ridge Regression,Baseline Random Forest,Baseline Category Trend,PSO Category Trend,PSO Ridge Regression,PSO Neural Network
+2023-24,2023,3,775.0,780.0,737.728571,692.87,818.0,817.757796,778.74652,762.4735
+2023-24,2023,4,312.0,302.0,307.528571,278.49,301.0,300.987528,302.158161,322.78384
+2023-24,2023,5,95.0,97.0,123.028571,118.07,60.0,60.000405,97.763572,232.58405

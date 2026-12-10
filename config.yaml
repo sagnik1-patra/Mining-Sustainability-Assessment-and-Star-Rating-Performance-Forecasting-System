@@ -1,0 +1,92 @@
+project:
+  name: Mining Sustainability Assessment and Star Rating Performance Forecasting System
+  version: 1.0.0
+  type: Regression and Forecasting
+  random_seed: 42
+dataset:
+  filename: RS_Session_270_AU_4097_B.csv
+  original_rows: 3
+  transformed_rows: 9
+  base_year: 2021
+  historical_years:
+  - 2021
+  - 2022
+  - 2023
+  star_ratings:
+  - 3
+  - 4
+  - 5
+preprocessing:
+  feature_scaling: StandardScaler
+  target_scaling_ann: StandardScaler
+  categorical_encoding: One Hot Encoding
+  features:
+  - Year_Index
+  - Rating_3
+  - Rating_4
+  - Rating_5
+  target: Number_of_Mines
+training:
+  split_method: Chronological Holdout
+  training_samples: 6
+  testing_samples: 3
+  test_year: 2023
+  final_training_samples: 9
+machine_learning:
+  algorithms:
+  - Linear Regression
+  - Ridge Regression
+  - Random Forest
+  - Category Linear Trend
+  - Artificial Neural Network
+  ridge_alpha: 1.0
+  random_forest_estimators: 100
+  random_forest_max_depth: 3
+neural_network:
+  input_dimension: 4
+  hidden_layers:
+  - 8
+  - 4
+  hidden_activation: relu
+  output_activation: linear
+  optimizer: Adam
+  learning_rate: 0.005
+  loss_function: mse
+  epochs: 300
+  batch_size: 3
+  early_stopping_patience: 30
+forecasting:
+  forecast_years:
+  - 2024
+  - 2025
+  - 2026
+  - 2027
+  - 2028
+  default_model: Category Linear Trend
+  negative_prediction_handling: Clip to zero
+  round_predictions: true
+evaluation:
+  metrics:
+  - MAE
+  - MSE
+  - RMSE
+  - R2_Score
+  - MAPE
+  best_holdout_model: Linear Regression
+  best_holdout_metrics:
+    MAE: 5.666666666666667
+    MSE: 43.00000000000023
+    RMSE: 6.557438524302018
+    R2_Score: 0.9994653647538606
+    MAPE: 1.9851842177818058
+output_files:
+  h5_model: model.h5
+  pickle_model: model.pkl
+  yaml_configuration: config.yaml
+  json_metadata: metadata.json
+limitations:
+- Only three historical reporting years.
+- Only nine transformed observations.
+- Model evaluation is exploratory.
+- Forecasts are illustrative projections.
+- Sustainability index is a proposed rating proxy.

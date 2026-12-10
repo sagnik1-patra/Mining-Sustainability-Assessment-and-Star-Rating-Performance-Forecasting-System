@@ -1,0 +1,4 @@
+Reporting_Year,Star_Rating,Actual_Mines,Linear Regression,Ridge Regression,Random Forest,Category Linear Trend,Artificial Neural Network
+2023-24,3,775.0,780.0,737.7286,692.87,818.0,740.6831
+2023-24,4,312.0,302.0,307.5286,278.49,301.0,405.2337
+2023-24,5,95.0,97.0,123.0286,118.07,60.0,200.7971

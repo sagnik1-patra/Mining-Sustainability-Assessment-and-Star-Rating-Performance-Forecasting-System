@@ -1,0 +1,8 @@
+Feature,Year_Index,Star_Rating,Number_of_Mines,Weighted_Rating,Total_Mines,Rating_Percentage,Sustainability_Contribution
+Year_Index,1.0,0.0,0.049047,0.068237,0.999859,-0.0,0.006831
+Star_Rating,0.0,1.0,-0.974278,-0.990309,-0.0,-0.97509,-0.992051
+Number_of_Mines,0.049047,-0.974278,1.0,0.994088,0.049054,0.998131,0.992518
+Weighted_Rating,0.068237,-0.990309,0.994088,1.0,0.06838,0.991519,0.997458
+Total_Mines,0.999859,-0.0,0.049054,0.06838,1.0,-0.0,0.006962
+Rating_Percentage,-0.0,-0.97509,0.998131,0.991519,-0.0,1.0,0.994275
+Sustainability_Contribution,0.006831,-0.992051,0.992518,0.997458,0.006962,0.994275,1.0

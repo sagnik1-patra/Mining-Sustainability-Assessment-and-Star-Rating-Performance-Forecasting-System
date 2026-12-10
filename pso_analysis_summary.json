@@ -1,0 +1,52 @@
+{
+    "project_name": "PSO-Based Mining Sustainability Assessment and Star Rating Performance Forecasting System",
+    "algorithm": "Particle Swarm Optimization",
+    "models_evaluated": 7,
+    "best_overall_model": "PSO Ridge Regression",
+    "best_pso_model": "PSO Ridge Regression",
+    "best_pso_metrics": {
+        "MAE": 5.450643587328898,
+        "MSE": 39.51184652418777,
+        "RMSE": 6.285844933196154,
+        "R2_Score": 0.9995087342839097,
+        "MAPE": 2.182293416717472
+    },
+    "forecast_model": "PSO Category Trend",
+    "optimized_ridge_alpha": 0.02665773640903844,
+    "historical_observations": 9,
+    "training_observations": 6,
+    "testing_observations": 3,
+    "forecast_years": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+    ],
+    "latest_historical_total_mines": 1182,
+    "final_predicted_total_mines": 1426,
+    "final_predicted_sustainability_index": 69.31276297335202,
+    "improvement_analysis": [
+        {
+            "Baseline_Model": "Baseline Category Trend",
+            "PSO_Model": "PSO Category Trend",
+            "Baseline_RMSE": 32.6343377442,
+            "PSO_RMSE": 32.5293476813,
+            "RMSE_Improvement_Percentage": 0.3217165419
+        },
+        {
+            "Baseline_Model": "Baseline Ridge Regression",
+            "PSO_Model": "PSO Ridge Regression",
+            "Baseline_RMSE": 27.0478210925,
+            "PSO_RMSE": 6.2858449332,
+            "RMSE_Improvement_Percentage": 76.7602539528
+        }
+    ],
+    "limitations": [
+        "PSO improvement is not guaranteed.",
+        "Only three holdout observations are available.",
+        "Training-only optimization may overfit.",
+        "R2 is not classification accuracy.",
+        "Forecasts are illustrative projections."
+    ]
+}

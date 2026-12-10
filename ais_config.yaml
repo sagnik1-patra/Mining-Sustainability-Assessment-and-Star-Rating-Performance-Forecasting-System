@@ -1,0 +1,78 @@
+project:
+  name: AIS-Based Mining Sustainability Assessment and Star Rating Performance Forecasting
+    System
+  version: 1.0.0
+  algorithm: Artificial Immune System
+  optimization_method: Clonal Selection Algorithm
+  random_seed: 42
+dataset:
+  filename: RS_Session_270_AU_4097_B.csv
+  original_rows: 3
+  transformed_rows: 9
+  historical_years:
+  - 2021
+  - 2022
+  - 2023
+  star_ratings:
+  - 3
+  - 4
+  - 5
+ais:
+  population_size: 40
+  generations: 100
+  selected_antibodies: 10
+  clones_per_antibody: 5
+  mutation_rate: 0.2
+  replacement_rate: 0.15
+  random_seed: 42
+ridge_optimization:
+  optimized_alpha: 0.026566622302669346
+  population_size: 20
+  generations: 40
+  validation: Training-only leave-one-observation-out
+neural_network:
+  input_dimension: 4
+  hidden_neurons: 4
+  hidden_activation: tanh
+  output_activation: linear
+  optimized_parameters: 25
+  population_size: 60
+  generations: 150
+  fine_tuning_optimizer: Adam
+  learning_rate: 0.003
+  epochs: 250
+training:
+  split_method: Chronological Holdout
+  training_samples: 6
+  testing_samples: 3
+  test_year: 2023
+  features:
+  - Year_Index
+  - Rating_3
+  - Rating_4
+  - Rating_5
+  target: Number_of_Mines
+forecasting:
+  years:
+  - 2024
+  - 2025
+  - 2026
+  - 2027
+  - 2028
+  default_model: AIS Category Trend
+evaluation:
+  best_overall_model: AIS Ridge Regression
+  best_ais_model: AIS Ridge Regression
+  metrics:
+  - MAE
+  - MSE
+  - RMSE
+  - R2_Score
+  - MAPE
+output_prefix: ais_
+limitations:
+- Only three historical reporting years.
+- Only nine transformed observations.
+- AIS optimization may overfit the small dataset.
+- Forecasts are illustrative projections.
+- Sustainability index is a proposed rating proxy.

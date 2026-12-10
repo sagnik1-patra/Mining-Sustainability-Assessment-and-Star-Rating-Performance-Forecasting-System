@@ -1,0 +1,8 @@
+Model,MAE,MSE,RMSE,R2_Score,MAPE,R2_Percentage,Model_Type,Test_Samples,Evaluation_Type,Rank
+PSO Ridge Regression,5.450644,39.511847,6.285845,0.999509,2.182293,99.950873,PSO Optimized,3,Chronological Holdout,1
+Baseline Linear Regression,5.666667,43.0,6.557439,0.999465,1.985184,99.946536,Baseline,3,Chronological Holdout,2
+Baseline Ridge Regression,23.257143,731.584626,27.047821,0.990904,11.915375,99.090393,Baseline,3,Chronological Holdout,3
+PSO Category Trend,29.589955,1058.158461,32.529348,0.986844,15.296151,98.684352,PSO Optimized,3,Chronological Holdout,4
+Baseline Category Trend,29.666667,1065.0,32.634338,0.986758,15.305378,98.675845,Baseline,3,Chronological Holdout,5
+Baseline Random Forest,46.236667,2800.160633,52.916544,0.965185,15.207338,96.518454,Baseline,3,Chronological Holdout,6
+PSO Neural Network,53.63146,6400.857925,80.005362,0.920416,49.965997,92.041572,PSO Optimized,3,Chronological Holdout,7
